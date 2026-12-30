@@ -83,6 +83,8 @@ g++ -std=c++17 -Wall -Wextra -Wpedantic \
 
 MIT License. See [LICENSE](LICENSE).
 
+Developed with Muse.
+
 ## 日本語
 
 display-audio-routerは、音声を再生しているウィンドウがあるディスプレイに合わせて、Windowsの再生デバイスを自動で切り替えるタスクトレイ常駐アプリです。各ディスプレイに再生デバイスを割り当てて使います。
